@@ -1,0 +1,35 @@
+mode = "dark"
+
+# The robot's lamp
+accent = "#f0c05a"
+selection = "#4a4339"
+muted = "#7d7263"
+
+# Charcoal sky
+background = "#212121"
+dark_background = "#1a1a1a"
+darker_background = "#131313"
+lighter_background = "#2e2f2c"
+
+# Moon dust and enamel patches
+foreground = "#e0d2b4"
+dark_foreground = "#988b76"
+light_foreground = "#c7b59c"
+bright_foreground = "#f0e4c8"
+
+# Rust, rag, lamp and planet
+red = "#d9634a"
+yellow = "#e0b050"
+orange = "#d6793f"
+green = "#a3a866"
+cyan = "#7fae9d"
+blue = "#76a0a8"
+magenta = "#c08a80"
+brown = "#8e5c3b"
+
+bright_red = "#ee8066"
+bright_yellow = "#f3d484"
+bright_green = "#bcc282"
+bright_cyan = "#a2cbb9"
+bright_blue = "#98bfc5"
+bright_magenta = "#d9a89c"
