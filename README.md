@@ -15,3 +15,7 @@ omarchy theme install https://github.com/dstankovd/omarchy-last-signal-theme
 **Created with Grok**
 
 The wallpaper was generated with AI, using Grok by SpaceXSI (formerly xAI), from an original written description, then enlarged and sharpened. The intro was animated from the wallpaper with code. The robot is an original design.
+
+## License
+
+[MIT](LICENSE), covering whatever rights the author holds in this theme. The artwork is AI-generated, so please keep the "Created with Grok" credit with it when you share it.
