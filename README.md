@@ -1,5 +1,7 @@
 # Last Signal
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/last-signal)
+
 A dark, warm theme for [Omarchy](https://omarchy.org). A rusty old repair robot sits on a broken radio dish and watches a planet rise.
 
 Charcoal sky, moon-dust cream, copper and rust, a teal planet, and the yellow of one small lamp. It comes with a short intro: the planet climbs over the horizon, then the robot's eye lights up.
